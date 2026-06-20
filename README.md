@@ -173,6 +173,6 @@ Python · pandas · NumPy · scikit-learn · LightGBM · XGBoost · Streamlit ·
 
 ## Author
 
-Built by **Abeli** — Data Scientist | ICT & Statistics, TARURA | Masawika AI Lab
+Built by **Habil Masawika** — Data Scientist | ICT & Statistics, TARURA
 
 This project was built as a portfolio piece demonstrating an end-to-end data science workflow: data ingestion, feature engineering, model comparison, realistic multi-step forecast validation, error analysis, and deployment-ready dashboarding.
