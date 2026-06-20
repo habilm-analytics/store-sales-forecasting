@@ -1,0 +1,1 @@
+Place the Kaggle CSV files here (train.csv, test.csv, stores.csv, oil.csv, holidays_events.csv, transactions.csv, sample_submission.csv). See README.md for download instructions.
